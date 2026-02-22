@@ -1,0 +1,1 @@
+token = "token giriniz" # Botunuzun token'ını buraya yapıştırın
